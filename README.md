@@ -79,7 +79,7 @@ cd laravel-docker-template
 Copy Laravel environment file:
 
 ```bash
-cp src/.env.example src/.env
+cp .env.example src/.env
 ```
 
 Update database settings:
