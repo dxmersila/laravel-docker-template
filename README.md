@@ -111,6 +111,10 @@ Run:
 
 ```bash
 composer install
+
+If composer install times out on Windows:
+
+COMPOSER_PROCESS_TIMEOUT=2000 composer install
 ```
 
 Generate application key:
